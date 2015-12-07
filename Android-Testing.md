@@ -7,3 +7,9 @@ http://calaba.sh/
 Robotium
 http://www.robotium.org
 
+Robolectric
+http://robolectric.org/
+
+Appium
+http://appium.io/
+
